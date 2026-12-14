@@ -4,7 +4,7 @@
   "description": "HTTP reverse proxy implementation based on Node.js and Docker",
   "main": "index.js",
   "scripts": {
-    "test": "mocha tests"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
